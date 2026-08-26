@@ -1279,6 +1279,8 @@ async def trigger_daily_kpi_snapshot(
     """
     from src.analytics.daily_kpi_snapshot import DailyKPISnapshotGenerator
 
+import utils.transport
+import utils.session
     generator = DailyKPISnapshotGenerator(db_service=postgres_service)
     result = generator.run_snapshot(target_date=target_date, period=period)
 
