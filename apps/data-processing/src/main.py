@@ -365,6 +365,8 @@ def start_scheduler():
         # Keep the application running
         import time
 
+import utils.transport
+import utils.session
         while True:
             time.sleep(1)
 
